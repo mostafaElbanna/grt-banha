@@ -1,0 +1,182 @@
+@font-face{
+    font-family: flat-font;
+    src: url(../fonts/JF-Flat-regular.ttf);
+}/*
+@font-face{
+    font-family: header-font;
+    src: url(../fonts/JF-Flat-regular);
+}*/
+.wrapper{
+    width: 100%;
+    overflow: hidden
+}
+.wrapper header{
+    width: 100%;
+    min-height: 12vh;
+    background-color: #3A3A3C;
+}
+.wrapper header .logo{
+    min-height: 12vh;
+    background-position: center;
+    background-repeat: no-repeat
+}
+.wrapper header .logo img{
+    height: 15vh
+}
+.wrapper header .note{
+    min-height: 12vh;
+    text-align: right;
+    padding-top: 6.5%
+}
+.wrapper header .note p{
+    color: #FFF;
+    font-family: flat-font;
+    font-size: 1.5vw
+}
+.wrapper header .contact{
+    min-height: 12vh;
+    padding-top: 15%
+}
+.wrapper header .contact a:link , .wrapper header .contact a:visited{
+    color: #FFF;
+    font-family: flat-font;
+    font-size: 1.2vw;
+    margin-left: 1vw
+}
+.wrapper header .contact a:hover , .wrapper header .contact a:active{
+    color: orange;
+}
+.wrapper header .social{
+    min-height: 12vh;
+    padding-top: 10%
+}
+.wrapper header .social a:link , .wrapper header .social a:visited{
+    color: #FFF;
+    margin-right: 0.5vw;
+    float: right
+}
+.wrapper header .social a:hover , .wrapper header .social a:active{
+    color: orange
+}
+.wrapper section .content{
+    min-height: 90vh;
+    margin-top: 8vh
+}
+.wrapper section .content .content-top{
+    width: 100%;
+    min-height: 40vh
+}
+.wrapper section .content .block{
+    width: 24%;
+    min-height: 40vh;
+    display: inline-block;
+    float: left;
+    margin-left: 0.67vw 
+}
+.wrapper section .content .block:hover , .wrapper section .content .block:active{
+    border: solid 1px #55AAFF;
+    -moz-border-radius: 60px;
+    -o-border-radius: 60px;
+    border-radius: 60px;
+    -moz-box-shadow: 1px 1px 1px #55AAFF;
+    -o-box-shadow: 1px 1px 1px #55AAFF;
+    -webkit-box-shadow: 1px 1px 1px #55AAFF;
+    box-shadow: 1px 1px 1px #55AAFF;
+} 
+.wrapper section .content .block .img{
+    width: 100%;
+    height: 32vh;
+    text-align: center
+}.wrapper section .content .block .img img{
+    width: 85%;
+    height: 110%
+}
+.wrapper section .content .block .title{
+    width: 100%;
+    min-height: 8vh;
+    text-align: center;
+    padding-top: 5vh
+}
+.wrapper section .content .block .title p{
+    font-family: flat-font;
+    font-size: 1.7vw;
+    color: #3A3A3C
+}
+.wrapper section .content .content-bottom{
+    width: 100%;
+    min-height: 40vh;
+    margin-top: 5vh
+}
+.wrapper .how{
+    width: 100%;
+    min-height: 55vh;
+    margin-top: 5vh;
+    background-color: #F0F0F0;
+    border-top: solid 1px #bbb;
+    margin-top: 3vh
+}
+.wrapper .how .how-top{
+    min-height: 10vh;
+    width: 15%;
+    display: block;
+    margin: 0 auto;
+    //border-bottom: solid 1px #B4B4B4;
+    text-align: center;
+    
+}
+.wrapper .how .how-top h3{
+    font-family: flat-font;
+    font-size: 2vw;
+    display: inline-block;
+    margin-left: 1vw
+}
+.wrapper .how .how-top span{
+    color: #FF7F00;
+    margin-right: 0.5vw
+}
+.wrapper .how .how-content{
+    min-height: 45vh;
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 3vh
+}
+.wrapper .how .how-content .how-block{
+    width: 30%;
+    min-height: 40vh;
+    margin-top: 3vh;
+    display: inline-block;
+    float: left;
+    margin-left: 2.5%
+}
+.wrapper .how .how-content .how-block .block-top{
+    width: 100%;
+    min-height: 14vh;
+    text-align: center;
+}
+.wrapper .how .how-content .how-block .block-bottom{
+    width: 70%;
+    margin: 0 auto;
+    min-height: 20vh;
+    text-align: center;
+}
+.wrapper .how .how-content .how-block .block-bottom p{
+    font-family: flat-font;
+    font-size: 1.3vw
+}
+.wrapper footer {
+    width: 100%;
+    height: 10vh;
+    padding-top: 2vh;
+    background-color: #3A3A3C;
+}
+.wrapper footer .footer-content {
+    width: 30%;
+    height: 7vh;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 1vh
+}
+.wrapper footer .footer-content p{
+    font-family: flat-font;
+    color: #FFF
+}

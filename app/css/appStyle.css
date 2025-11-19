@@ -1,0 +1,76 @@
+@font-face {
+    font-family: flatFont;
+    src: url(..//fonts/JF-Flat-regular.ttf);
+}
+header{
+    height: 15vh;
+    background-color: #d5d5d5
+}
+header .logo{
+    height: 15vh;
+    background-position: center;
+   // outline: solid 1px red;
+	//margin-left:15vh;
+    background-repeat: no-repeat
+}
+header .welcom{
+    height: 10vh;
+    margin-top: 5vh;
+    padding-top: 3vh;
+    text-align:left;
+   //  outline: solid 1px red;
+	
+    padding-right: 5vh
+}
+header .welcom p{
+    font-size: 2vw;
+    color: #FFF;
+    font-family: flatFont , Arial , Tahoma 
+}
+section{
+    height: 75vh;
+	width:150%;
+//outline: solid 1px red;
+    background-color: #ededed
+}
+section .login-form{
+    height: 68vh;
+  //  outline: solid 1px red;
+    margin-top: 10vh
+}
+section .login-form label{
+    font-family: flatFont;
+    font-size: 1vw;
+    color: red;
+    margin-top: 1vh;
+}
+section .login-form .form-group p{
+    color: red;
+    font-family: flatFont;
+    font-size: 1.2vw;
+    position: relative;
+    left: 3vw;
+    font-weight: bold;
+}
+section .login-form .form-group input{
+    font-size: 1.5vw;
+    width: 100%;
+    font-family: flatFont , Arial , Tahoma ;
+    min-height: 10vh;
+    direction: rtl;
+    text-align: right
+}
+section .login-form .form-group input#submit{
+    text-align: center
+}
+footer{
+    background-color: #222;
+    height: 10vh
+}
+footer p{
+    color: #ddd;
+    font-family: flatFont , Arial , Tahoma ;
+    font-size: 1vw;
+    margin-top: 4vh;
+    text-align: center
+}

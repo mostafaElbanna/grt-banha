@@ -1,0 +1,1639 @@
+@font-face {
+    font-family: flatFont;
+    src: url(..//fonts/JF-Flat-regular.ttf);
+}
+.welcom p{
+    display: inline-block;
+    margin-right: 40%
+}
+.logout{
+    width: 100px;
+    display: inline-block
+}
+.logout a:visited , .logout a:link{
+    display: block;
+    font-family: flatFont;
+   
+    color:#1A237E; 
+}
+section {
+    height: 150vh;
+	
+}
+section .left{
+  //  min-height: 130vh;
+    padding-top: 5vh
+}
+section .left .left-content{
+    width: 100%;
+	
+    //min-height: 220vh;
+   // border: solid 1px #bbb;
+    border-radius: 5px
+	
+}
+section .right{
+    min-height: 60vh;
+	
+    padding-top: 18vh
+}
+section .right .nav{
+    width: 100%;
+	//border: solid 1px #bbb;
+    min-height: 70vh
+}
+section .right .nav ul{
+    width: 100%;
+    min-height: 70vh;
+	
+    text-align: center
+}
+section .right .nav ul li{
+    list-style-type: none;
+    width: 100%;
+}
+section .right .nav ul li a:link , section .right .nav ul li a:visited{
+    display: block;
+    width: 116%;
+    min-height: 7vh;
+    color: #FFF;
+    text-align: center;
+    font-family: flatFont;
+    margin-bottom: 2vh;
+	
+    padding-top: 1.5vh;
+    position: relative;
+    right: 3vw;
+    font-size: 1.3vw;
+    border: solid 1px #116DB0;
+    background-color: #116DB0;
+    border-radius: 5px;
+	
+}
+.border{
+	 border-radius: 5px;
+	 border: solid 1px #bbb;
+	margin-bottom:2vh;
+	padding-left:10px;
+	background-color:#d5d5d5;
+	 padding-top:50px;
+	}
+section .right .nav ul li a:active , section .right .nav ul li a:hover{
+    text-decoration: none;
+    background-color: #000071;
+    border: solid 1px #000071;
+    color: #FFF;
+}
+section .left .left-content .page-content{
+    width: 100%;
+    min-height: 10vh;
+    padding-top: 2.9vh;
+    border-bottom: solid 1px #bbb
+}
+section .left .left-content .page-content p{
+    text-align: center;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    color: #3A3A3C
+}
+section .left .left-content .controllers-content{
+    width: 100%;
+    min-height: 90vh;
+    padding-top: 7vh;
+   // outline: solid 1px red;
+}
+section .left .left-content .controllers-content .controllers{
+    width: 30%;
+    margin: 0 auto;
+    min-height: 41vh
+}
+section .left .left-content .controllers-content .controllers ul{
+    list-style-type: none;
+}
+section .left .left-content .controllers-content .controllers ul li{
+    list-style-type: none;
+    position: relative;
+    right: 3vw
+}
+section .left .left-content .controllers-content .controllers ul li button{
+    display: block;
+    width: 117%;
+    min-height: 8vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    padding-top: 2vh;
+    margin-top: 4vh;
+}
+section .left .left-content .controller {
+    width: 100%;
+   // min-height: 120vh;
+    padding-top: 7vh;
+    display: block;
+}
+section .left .left-content label{
+    font-family: flatFont;
+    font-size: 1vw;
+    //color: red;
+    font-weight: bold;
+    margin-bottom: 2vh;
+    float: right
+}
+section .left .left-content .controller .add-form{
+    width: 80%;
+    min-height: 76vh;
+    margin: 0 auto;
+    padding-top: 3vh;
+  //  outline: solid 1px red
+}
+section .left .left-content .controller .add-form .add-form-left{
+    width: 50%;
+    min-height: 55vh;
+    float: left;
+    display: inline-block;
+    padding-top: 1vh;
+    border-right: solid 1px #bbb;
+   // outline: solid 1px red
+}
+section .left .left-content .controller .add-form .add-form-left .form-group{
+    width: 85%;
+    float: left
+}
+section .left .left-content .controller .add-form .add-form-left .form-group input{
+    text-align: right;
+    font-family: flatFont;
+    min-height: 8vh;
+    margin-top: 2vh
+}
+section .left .left-content .controller .add-form .add-form-left .form-group textarea{
+    text-align: right;
+    font-family: flatFont;
+    height: 200px;
+    direction: rtl;
+    margin-top: 2vh
+}
+section .left .left-content .controller .add-form .add-form-left .form-group label{
+    color: #000;
+}
+section .left .left-content .controller .add-form .add-form-left select {
+    text-align: right;
+    font-family: flatFont;
+    min-height: 8vh;
+    margin-top: 2vh
+}
+
+section .left .left-content .controller .add-form .add-form-right{
+    width: 50%;
+    min-height: 5vh;
+    float: right;
+    display: inline-block;
+    padding-top: 1vh;
+  //  outline: solid 1px red
+}
+section .left .left-content .controller .add-form .add-form-right .form-group{
+    width: 85%;
+    float: right
+}
+section .left .left-content .controller .add-form .add-form-right .form-group input{
+    text-align: right;
+    font-family: flatFont;
+    min-height: 8vh;
+    direction: rtl;
+    margin-top: 2vh
+}
+section .left .left-content .controller .add-form-bottom{
+    width: 100%;
+    min-height: 15vh;
+    margin-top: 2vh;
+  //  outline: solid 1px red
+}
+.select2  {
+    text-align: center;
+    font-family: flatFont;
+    min-height: 8vh;
+     float: right;
+    margin-top: 2vh;
+	margin-bottom:2vh;
+	
+	width: 99%;
+ //  outline: solid 1px red
+}
+/* bana*/
+.select1  {
+     text-align: right;
+    font-family: flatFont;
+    min-height: 8vh;
+     float: left;
+    margin-top: 2vh;
+	margin-bottom:2vh;
+	
+	width:90%;
+   outline: solid 1px red
+}
+section .left .left-content .controller .add-form-bottom .add-form-bottom-left{
+    width: 50%;
+    min-height: 15vh;
+    display: inline-block;
+    float: left;
+  //  outline: solid 1px #000;
+}
+section .left .left-content .controller .add-form-bottom .add-form-bottom-left a{
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-bottom: 2vh;
+    margin-left: 20%;
+    position: relative;
+    right: 4.1vw;
+}
+section .left .left-content .controller .add-form-bottom .add-form-bottom-left button{
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-bottom: 2vh;
+    margin-left: 20%;
+}
+section .left .left-content .controller .add-form-bottom .add-form-bottom-right{
+    width: 50%;
+    min-height: 15vh;
+    display: inline-block;
+    float: left;
+   // outline: solid 1px red;
+}
+section .left .left-content .controller .add-form-bottom .add-form-bottom-right input{
+    width: 85%;
+    float: right;
+    display: inline-block;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    min-height: 7vh;
+}
+section .left .left-content .controller .add-form-bottom .add-form-bottom-right button{
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-left: 33%;
+}
+section .left .left-content .controller .add-form-bottom .add-form-bottom-left a{
+    display: inline-block;
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-left: 33%;
+}
+section .left .left-content .controller .add-form-bottom .add-form-bottom-right button[name=updateBlood]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .controller .add-form-bottom .add-form-bottom-right button[name=updateCare]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .controller .add-form-bottom .add-form-bottom-right button[name=updateIncub]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .controller .add-form-bottom .add-form-bottom-right button[name=updateLabs]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .controller .add-form-bottom .add-form-bottom-right button[name=updateCenter]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .controller .add-form-bottom .add-form-bottom-right button[name=updateDoctor]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 1vh
+}
+section .left .left-content .controller .add-form-bottom .add-form-bottom-right button[name=updatePharma]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .controller .add-form-bottom .add-form-bottom-right button[name=updateHos]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .controller .delete-form{
+    width: 50%;
+    min-height: 20vh;
+    margin: 0 auto;
+    position: relative;
+    top: 10vh;
+  //  outline: solid 1px red
+}
+section .left .left-content .controller .delete-form .delete-form-left{
+    width: 30%;
+    min-height: 30vh;
+    display: inline-block;
+    float: left;
+    //outline: solid 1px red
+}
+section .left .left-content .controller .delete-form .delete-form-left .form-group{
+    width: 100%;
+}
+section .left .left-content .controller .delete-form .delete-form-left .form-group button{
+    width: 100%;
+    font-family: flatFont;
+    font-size: 1.3vw;
+    min-height: 7vh;
+    float: left;
+    margin-top: 4vh;
+    color: #000;
+}
+section .left .left-content .controller .delete-form .delete-form-left .form-group button[type=button]{
+    color: #FFF
+}
+section .left .left-content .controller .delete-form .delete-form-right{
+    width: 70%;
+    min-height: 20vh;
+    display: inline-block;
+    float: left;
+   // outline: solid 1px red
+}
+section .left .left-content .controller .delete-form .delete-form-right input{
+    width: 90%;
+    min-height: 7vh;
+    float: right;
+    font-family: flatFont;
+    font-size: 1.3vw;
+    text-align: right;
+    margin-top: 4vh;
+}
+section .left .left-content .controller .add-pharma,
+section .left .left-content .controller .add-doctor,
+section .left .left-content .controller .add-hospital{
+    width: 80%;
+   // min-height: 115vh;
+    margin: 0 auto;
+    padding-top: 3vh;
+   // outline: solid 1px red
+}
+section .left .left-content .controller .update-pharma{
+    width: 80%;
+    min-height: 90vh;
+    margin: 0 auto;
+    padding-top: 3vh
+}
+section .left .left-content .controller .delete-pharma{
+    width: 80%;
+    min-height: 90vh;
+    margin: 0 auto;
+    padding-top: 3vh
+}
+section .left .left-content .controller .add-pharma .add-right,
+section .left .left-content .controller .update-pharma .add-right,
+section .left .left-content .controller .add-doctor .add-right,
+section .left .left-content .controller .update-doctor .add-right,
+section .left .left-content .controller .add-hospital .add-right,
+section .left .left-content .controller .update-hospital .add-right{
+    width: 49%;
+    min-height: 33vh;
+    border-left: solid 1px #bbb;
+    margin-left: 5px;
+    display: inline-block;
+   // outline: solid 1px red
+}
+section .left .left-content .controller .add-doctor .add-right .form-group{
+    width: 100%;
+}
+section .left .left-content .controller .add-doctor .add-right .form-group input{
+    width: 90%;
+    float: right;
+    min-height: 7vh;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    margin-bottom: 2vh;
+}
+section .left .left-content .controller .add-doctor .add-left .form-group input{
+    width: 90%;
+    float: left;
+    min-height: 7vh;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    margin-bottom: 2vh;
+}
+section .left .left-content .controller .add-doctor .add-left .form-group textarea{
+    width: 90%;
+    float: left;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    margin-bottom: 2vh;
+}
+section .left .left-content .controller .add-doctor .add-right .radio{
+    width: 100%;
+}
+section .left .left-content .controller .add-doctor .add-right .radio label{
+    float: right;
+    font-family: flatFont;
+    margin-left: 1vw;
+    color: #000;
+    clear: right
+}
+section .left .left-content .controller .checkbox{
+    width: 90%;
+    float: left;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    text-align: right;
+    margin-bottom: 2vh;
+}
+section .left .left-content .controller .checkbox label{
+    color: #000;
+}
+section .left .left-content .controller .add-pharma .add-left,
+section .left .left-content .controller .update-pharma .add-left,
+section .left .left-content .controller .add-doctor .add-left,
+section .left .left-content .controller .update-doctor .add-left,
+section .left .left-content .controller .add-hospital .add-left,
+section .left .left-content .controller .update-hospital .add-left{
+    width: 49%;
+    min-height: 33vh;
+    display: inline-block;
+    margin-left: 5px;
+    float: left;
+    //outline: solid 1px red
+}
+section .left .left-content .controller .add-doctor-hos{
+    width: 85%;
+    margin: 0 auto;
+    min-height: 70vh;
+    //outline: solid 1px red;
+}
+section .left .left-content .controller .add-doctor-hos .add-doctor-hos-top{
+    width: 100%;
+    min-height: 15vh;
+   // outline: solid 1px red;
+}
+section .left .left-content .controller .add-doctor-hos .add-doctor-hos-center{
+    width: 100%;
+    min-height: 60vh;
+   // outline: solid 1px red;
+}
+section .left .left-content .controller .add-doctor-hos .add-doctor-hos-bottom{
+    width: 100%;
+    min-height: 15vh;
+   // outline: solid 1px red;
+}
+
+section .left .left-content .managers-content{
+    width: 100%;
+   // min-height: 130vh;
+    margin: 0 auto;
+    margin-top: 1.3vh;
+    padding-top: 5vh;
+  //  padding-right: 40vh;
+   // outline: solid 1px red
+}
+section .left .left-content .managers-content button{
+    font-family: flatFont;
+    display: block;
+    width: 30%;
+    margin: 0 auto;
+    margin-bottom: 4vh;
+	
+    //outline: solid 1px red
+}
+section .left .left-content .managers-content table thead tr th, section .left .left-content .managers-content table tbody tr td{
+    text-align: center;
+    background-color: #F9F0C3;
+    font-family: flatFont;
+    
+}
+section .left .left-content .managers-content table tbody tr td a{
+    text-align: center;
+    position: relative;
+    top: 5px;
+}
+section .left .left-content .managers-content table tbody tr td button{
+    text-align: center;
+    width: 100%;
+    padding: 0;
+    height: 4vh;
+    background-color: #F9F0C3;
+    border: none;
+    color: #337AB7
+}
+section .left .left-content .managers-content table tbody tr td button:hover{
+    color: #23527C;
+    text-decoration: underline;
+}
+section .left .left-content .add-user{
+    width: 95%;
+    min-height: 120vh;
+    margin: 0 auto;
+    margin-top: 1.3vh;
+   // display: none;
+    padding-top: 10vh;
+   // outline: solid 1px red
+}
+section .left .left-content .add-user .add-user-form , section .left .left-content .add-user .update-user-form{
+    width: 55%;
+    min-height: 90vh;
+    margin: 0 auto;
+    //outline: solid 1px red;
+}
+section .left .left-content .add-user .add-user-form .form-group , section .left .left-content .add-user .update-user-form .form-group{
+    width: 80%;
+    float: right;
+}
+section .left .left-content .add-user .add-user-form .form-group input , section .left .left-content .add-user .update-user-form .form-group input{
+    text-align: right;
+    font-family: flatFont;
+    min-height: 7vh;
+}
+section .left .left-content .add-user .add-user-form .form-group input[type=submit] ,
+section .left .left-content .add-user .add-user-form .form-group a ,
+section .left .left-content .add-user .update-user-form .form-group input[type=submit] , 
+section .left .left-content .add-user .update-user-form .form-group a
+{
+    width: 100%;
+    text-align: center;
+    font-size: 1.5vw;
+    font-family: flatFont;
+}
+section .left .left-content .add-user .add-user-form .checkbox , 
+section .left .left-content .add-user .update-user-form .checkbox
+{
+    display: block;
+    width: 80%;
+    float: right;
+}
+section .left .left-content .add-user .add-user-form .checkbox label , 
+section .left .left-content .add-user .update-user-form .checkbox label
+{
+    color: #000;
+}
+.add-doctor{
+    overflow: hidden;
+}
+.add-doctor-content{
+    width: 60%;
+    min-height: 120vh;
+    margin: 0 auto;
+    outline: solid 1px red;
+}
+<!--bana------------------------------------------------------------------------------------>
+section .left .left-content .con1 .add-form{
+    width: 80%;
+    min-height: 76vh;
+    margin: 0 auto;
+    padding-top: 3vh;
+  //  outline: solid 1px red
+}
+section .left .left-content .con1 .add-form .add-form-left{
+    width: 50%;
+    min-height: 55vh;
+    float: left;
+    display: inline-block;
+    padding-top: 1vh;
+    border-right: solid 1px #bbb;
+   // outline: solid 1px red
+}
+section .left .left-content .con1 .add-form .add-form-left .form-group{
+    width: 85%;
+    float: left
+}
+section .left .left-content .con1 .add-form .add-form-left .form-group input{
+    text-align: right;
+    font-family: flatFont;
+    min-height: 8vh;
+    margin-top: 2vh
+}
+section .left .left-content .con1 .add-form .add-form-left .form-group textarea{
+    text-align: right;
+    font-family: flatFont;
+    margin-top: 2vh
+}
+section .left .left-content .con1 .add-form .add-form-left .form-group label{
+    color: #000;
+}
+section .left .left-content .con1 .add-form .add-form-left select {
+    font-family: flatFont
+}
+section .left .left-content .con1 .add-form .add-form-right{
+    width: 50%;
+    min-height: 5vh;
+    //float: right;
+    display: inline-block;
+    padding-top: 10vh;
+	padding-left:20vh;
+	
+  //  outline: solid 1px red
+}
+section .left .left-content .con1 .add-form .add-form-right .form-group{
+    width: 85%;
+	margin-left:50vh;
+   // float: right
+}
+section .left .left-content .con1 .add-form .add-form-right .form-group input{
+    text-align: right;
+    font-family: flatFont;
+    min-height: 8vh;
+    margin-top: 2vh
+}
+section .left .left-content .con1 .add-form-bottom{
+    width: 100%;
+    min-height: 15vh;
+    margin-top: 2vh;
+  //  outline: solid 1px red
+}
+section .left .left-content .con1 .add-form-bottom .add-form-bottom-left{
+    width: 50%;
+    min-height: 15vh;
+    display: inline-block;
+    float: left;
+  //  outline: solid 1px #000;
+}
+section .left .left-content .con1 .add-form-bottom .add-form-bottom-left a{
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-bottom: 2vh;
+    margin-left: 20%;
+    position: relative;
+    right: 4.1vw;
+}
+section .left .left-content .con1 .add-form-bottom .add-form-bottom-left button{
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-bottom: 2vh;
+    margin-left: 20%;
+}
+section .left .left-content .con1 .add-form-bottom .add-form-bottom-right{
+    width: 50%;
+    min-height: 15vh;
+    display: inline-block;
+    float: left;
+   // outline: solid 1px red;
+}
+section .left .left-content .con1 .add-form-bottom .add-form-bottom-right input{
+    width: 85%;
+    float: right;
+    display: inline-block;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    min-height: 7vh;
+}
+section .left .left-content .con1 .add-form-bottom .add-form-bottom-right button{
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-left: 33%;
+}
+section .left .left-content .con1 .add-form-bottom .add-form-bottom-left a{
+    display: inline-block;
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-left: 33%;
+}
+section .left .left-content .con1 .add-form-bottom .add-form-bottom-right button[name=updateBlood]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .con1 .add-form-bottom .add-form-bottom-right button[name=updateCare]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .con1 .add-form-bottom .add-form-bottom-right button[name=updateIncub]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .con1 .add-form-bottom .add-form-bottom-right button[name=updateLabs]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .con1 .add-form-bottom .add-form-bottom-right button[name=updateCenter]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .con1 .add-form-bottom .add-form-bottom-right button[name=updateDoctor]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 1vh
+}
+section .left .left-content .con1 .add-form-bottom .add-form-bottom-right button[name=updatePharma]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .con1 .add-form-bottom .add-form-bottom-right button[name=updateHos]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .con1 .delete-form{
+    width: 50%;
+    min-height: 20vh;
+    margin: 0 auto;
+    position: relative;
+    top: 10vh;
+  //  outline: solid 1px red
+}
+section .left .left-content .con1 .delete-form .delete-form-left{
+    width: 30%;
+    min-height: 30vh;
+    display: inline-block;
+    float: left;
+    //outline: solid 1px red
+}
+section .left .left-content .con1 .delete-form .delete-form-left .form-group{
+    width: 100%;
+}
+section .left .left-content .con1 .delete-form .delete-form-left .form-group button{
+    width: 100%;
+    font-family: flatFont;
+    font-size: 1.3vw;
+    min-height: 7vh;
+    float: left;
+    margin-top: 4vh;
+    color: #000;
+}
+section .left .left-content .con1 .delete-form .delete-form-left .form-group button[type=button]{
+    color: #FFF
+}
+section .left .left-content .con1 .delete-form .delete-form-right{
+    width: 70%;
+    min-height: 20vh;
+    display: inline-block;
+    float: left;
+   // outline: solid 1px red
+}
+section .left .left-content .con1 .delete-form .delete-form-right input{
+    width: 90%;
+    min-height: 7vh;
+    float: right;
+    font-family: flatFont;
+    font-size: 1.3vw;
+    text-align: right;
+    margin-top: 4vh;
+}
+section .left .left-content .con1 .add-pharma,
+section .left .left-content .con1 .add-doctor,
+section .left .left-content .con1 .add-hospital{
+    width: 80%;
+    min-height: 115vh;
+    margin: 0 auto;
+    padding-top: 3vh;
+   // outline: solid 1px red
+}
+section .left .left-content .con1 .update-pharma{
+    width: 80%;
+    min-height: 90vh;
+    margin: 0 auto;
+    padding-top: 3vh
+}
+section .left .left-content .con1 .delete-pharma{
+    width: 80%;
+    min-height: 90vh;
+    margin: 0 auto;
+    padding-top: 3vh
+}
+section .left .left-content .con1 .add-pharma .add-right,
+section .left .left-content .con1 .update-pharma .add-right,
+section .left .left-content .con1 .add-doctor .add-right,
+section .left .left-content .con1 .update-doctor .add-right,
+section .left .left-content .con1 .add-hospital .add-right,
+section .left .left-content .con1 .update-hospital .add-right{
+    width: 49%;
+    min-height: 73vh;
+    border-left: solid 1px #bbb;
+    margin-left: 5px;
+    display: inline-block;
+   // outline: solid 1px red
+}
+section .left .left-content .con1 .add-doctor .add-right .form-group{
+    width: 100%;
+}
+section .left .left-content .con1 .add-doctor .add-right .form-group input{
+    width: 90%;
+    float: right;
+    min-height: 7vh;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    margin-bottom: 2vh;
+}
+section .left .left-content .con1 .add-doctor .add-left .form-group input{
+    width: 90%;
+    float: left;
+    min-height: 7vh;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    margin-bottom: 2vh;
+}
+section .left .left-content .con1 .add-doctor .add-left .form-group textarea{
+    width: 90%;
+    float: left;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    margin-bottom: 2vh;
+}
+section .left .left-content .con1 .add-doctor .add-right .radio{
+    width: 100%;
+}
+section .left .left-content .con1 .add-doctor .add-right .radio label{
+    float: right;
+    font-family: flatFont;
+    margin-left: 1vw;
+    color: #000;
+    clear: right
+}
+section .left .left-content .con1 .checkbox{
+    width: 90%;
+    float: left;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    text-align: right;
+    margin-bottom: 2vh;
+}
+section .left .left-content .con1 .checkbox label{
+    color: #000;
+}
+section .left .left-content .con1 .add-pharma .add-left,
+section .left .left-content .con1 .update-pharma .add-left,
+section .left .left-content .con1 .add-doctor .add-left,
+section .left .left-content .con1 .update-doctor .add-left,
+section .left .left-content .con1 .add-hospital .add-left,
+section .left .left-content .con1 .update-hospital .add-left{
+    width: 49%;
+    min-height: 75vh;
+    display: inline-block;
+    margin-left: 5px;
+    float: left;
+    //outline: solid 1px red
+}
+section .left .left-content .con1 .add-doctor-hos{
+    width: 85%;
+    margin: 0 auto;
+    min-height: 70vh;
+    //outline: solid 1px red;
+}
+section .left .left-content .con1 .add-doctor-hos .add-doctor-hos-top{
+    width: 100%;
+    min-height: 15vh;
+   // outline: solid 1px red;
+}
+section .left .left-content .con1 .add-doctor-hos .add-doctor-hos-center{
+    width: 100%;
+    min-height: 60vh;
+   // outline: solid 1px red;
+}
+section .left .left-content .con1 .add-doctor-hos .add-doctor-hos-bottom{
+    width: 100%;
+    min-height: 15vh;
+   // outline: solid 1px red;
+}
+<!--bana------------------------------------------------------------------------------------>
+section .left .left-content .control .add-form{
+    width: 80%;
+    min-height: 76vh;
+    margin: 0 auto;
+    padding-top: 3vh;
+  //  outline: solid 1px red
+}
+section .left .left-content .control .add-form .add-form-left{
+    width: 50%;
+    min-height: 55vh;
+    float: left;
+    display: inline-block;
+    padding-top: 1vh;
+    border-right: solid 1px #bbb;
+   // outline: solid 1px red
+}
+section .left .left-content .control .add-form .add-form-left .form-group{
+    width: 85%;
+    float: left
+}
+section .left .left-content .control .add-form .add-form-left .form-group input{
+    text-align: right;
+    font-family: flatFont;
+    min-height: 8vh;
+    margin-top: 2vh
+}
+section .left .left-content .control .add-form .add-form-left .form-group textarea{
+    text-align: right;
+    font-family: flatFont;
+    margin-top: 2vh
+}
+section .left .left-content .control .add-form .add-form-left .form-group label{
+    color: #000;
+}
+section .left .left-content .control .add-form .add-form-left select {
+    font-family: flatFont
+}
+section .left .left-content .control .add-form .add-form-right{
+    width: 50%;
+    min-height: 5vh;
+    //float: right;
+    display: inline-block;
+    padding-top: 10vh;
+    padding-left:20vh;
+    
+  //  outline: solid 1px red
+}
+section .left .left-content .control .add-form .add-form-right .form-group{
+    width: 85%;
+    margin-left:50vh;
+   // float: right
+}
+section .left .left-content .control .add-form .add-form-right .form-group input{
+    text-align: right;
+    font-family: flatFont;
+    min-height: 8vh;
+    margin-top: 2vh
+}
+section .left .left-content .control .add-form-bottom{
+    width: 100%;
+    min-height: 15vh;
+    margin-top: 2vh;
+  //  outline: solid 1px red
+}
+section .left .left-content .control .add-form-bottom .add-form-bottom-left{
+    width: 50%;
+    min-height: 15vh;
+    display: inline-block;
+    float: left;
+  //  outline: solid 1px #000;
+}
+section .left .left-content .control .add-form-bottom .add-form-bottom-left a{
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-bottom: 2vh;
+    margin-left: 20%;
+    position: relative;
+    right: 4.1vw;
+}
+section .left .left-content .control .add-form-bottom .add-form-bottom-left button{
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-bottom: 2vh;
+    margin-left: 20%;
+}
+section .left .left-content .control .add-form-bottom .add-form-bottom-right{
+    width: 50%;
+    min-height: 15vh;
+    display: inline-block;
+    float: left;
+   // outline: solid 1px red;
+}
+section .left .left-content .control .add-form-bottom .add-form-bottom-right input{
+    width: 85%;
+    float: right;
+    display: inline-block;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    min-height: 7vh;
+}
+section .left .left-content .control .add-form-bottom .add-form-bottom-right button{
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-left: 33%;
+}
+section .left .left-content .control .add-form-bottom .add-form-bottom-left a{
+    display: inline-block;
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-left: 33%;
+}
+section .left .left-content .control .add-form-bottom .add-form-bottom-right button[name=updateBlood]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .control .add-form-bottom .add-form-bottom-right button[name=updateCare]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .control .add-form-bottom .add-form-bottom-right button[name=updateIncub]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .control .add-form-bottom .add-form-bottom-right button[name=updateLabs]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .control .add-form-bottom .add-form-bottom-right button[name=updateCenter]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .control .add-form-bottom .add-form-bottom-right button[name=updateDoctor]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 1vh
+}
+section .left .left-content .control .add-form-bottom .add-form-bottom-right button[name=updatePharma]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .control .add-form-bottom .add-form-bottom-right button[name=updateHos]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .control .delete-form{
+    width: 50%;
+    min-height: 20vh;
+    margin: 0 auto;
+    position: relative;
+    top: 10vh;
+  //  outline: solid 1px red
+}
+section .left .left-content .control .delete-form .delete-form-left{
+    width: 30%;
+    min-height: 30vh;
+    display: inline-block;
+    float: left;
+    //outline: solid 1px red
+}
+section .left .left-content .control .delete-form .delete-form-left .form-group{
+    width: 100%;
+}
+section .left .left-content .control .delete-form .delete-form-left .form-group button{
+    width: 100%;
+    font-family: flatFont;
+    font-size: 1.3vw;
+    min-height: 7vh;
+    float: left;
+    margin-top: 4vh;
+    color: #000;
+}
+section .left .left-content .control .delete-form .delete-form-left .form-group button[type=button]{
+    color: #FFF
+}
+section .left .left-content .control .delete-form .delete-form-right{
+    width: 70%;
+    min-height: 20vh;
+    display: inline-block;
+    float: left;
+   // outline: solid 1px red
+}
+section .left .left-content .control .delete-form .delete-form-right input{
+    width: 90%;
+    min-height: 7vh;
+    float: right;
+    font-family: flatFont;
+    font-size: 1.3vw;
+    text-align: right;
+    margin-top: 4vh;
+}
+section .left .left-content .control .add-pharma,
+section .left .left-content .control .add-doctor,
+section .left .left-content .control .add-hospital{
+    width: 80%;
+    min-height: 115vh;
+    margin: 0 auto;
+    padding-top: 3vh;
+   // outline: solid 1px red
+}
+section .left .left-content .control .update-pharma{
+    width: 80%;
+    min-height: 90vh;
+    margin: 0 auto;
+    padding-top: 3vh
+}
+section .left .left-content .control .delete-pharma{
+    width: 80%;
+    min-height: 90vh;
+    margin: 0 auto;
+    padding-top: 3vh
+}
+section .left .left-content .control .add-pharma .add-right,
+section .left .left-content .control .update-pharma .add-right,
+section .left .left-content .control .add-doctor .add-right,
+section .left .left-content .control .update-doctor .add-right,
+section .left .left-content .control .add-hospital .add-right,
+section .left .left-content .control .update-hospital .add-right{
+    width: 49%;
+    min-height: 73vh;
+    border-left: solid 1px #bbb;
+    margin-left: 5px;
+    display: inline-block;
+   // outline: solid 1px red
+}
+section .left .left-content .control .add-doctor .add-right .form-group{
+    width: 100%;
+}
+section .left .left-content .control .add-doctor .add-right .form-group input{
+    width: 90%;
+    float: right;
+    min-height: 7vh;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    margin-bottom: 2vh;
+}
+section .left .left-content .control .add-doctor .add-left .form-group input{
+    width: 90%;
+    float: left;
+    min-height: 7vh;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    margin-bottom: 2vh;
+}
+section .left .left-content .control .add-doctor .add-left .form-group textarea{
+    width: 90%;
+    float: left;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    margin-bottom: 2vh;
+}
+section .left .left-content .control .add-doctor .add-right .radio{
+    width: 100%;
+}
+section .left .left-content .control .add-doctor .add-right .radio label{
+    float: right;
+    font-family: flatFont;
+    margin-left: 1vw;
+    color: #000;
+    clear: right
+}
+section .left .left-content .control .checkbox{
+    width: 90%;
+    float: left;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    text-align: right;
+    margin-bottom: 2vh;
+}
+section .left .left-content .control .checkbox label{
+    color: #000;
+}
+section .left .left-content .control .add-pharma .add-left,
+section .left .left-content .control .update-pharma .add-left,
+section .left .left-content .control .add-doctor .add-left,
+section .left .left-content .control .update-doctor .add-left,
+section .left .left-content .control .add-hospital .add-left,
+section .left .left-content .control .update-hospital .add-left{
+    width: 49%;
+    min-height: 75vh;
+    display: inline-block;
+    margin-left: 5px;
+    float: left;
+    //outline: solid 1px red
+}
+section .left .left-content .control .add-doctor-hos{
+    width: 85%;
+    margin: 0 auto;
+    min-height: 70vh;
+    //outline: solid 1px red;
+}
+section .left .left-content .control .add-doctor-hos .add-doctor-hos-top{
+    width: 100%;
+    min-height: 15vh;
+   // outline: solid 1px red;
+}
+section .left .left-content .control .add-doctor-hos .add-doctor-hos-center{
+    width: 100%;
+    min-height: 60vh;
+   // outline: solid 1px red;
+}
+section .left .left-content .control .add-doctor-hos .add-doctor-hos-bottom{
+    width: 100%;
+    min-height: 15vh;
+   // outline: solid 1px red;
+}
+
+<!--bana------------------------------------------------------------------------------------>
+section .left .left-content .con .add-form{
+    width: 80%;
+    min-height: 76vh;
+    margin: 0 auto;
+    padding-top: 3vh;
+  //  outline: solid 1px red
+}
+section .left .left-content .con .add-form .add-form-left{
+    width: 50%;
+    min-height: 55vh;
+    float: left;
+    display: inline-block;
+    padding-top: 1vh;
+    border-right: solid 1px #bbb;
+   // outline: solid 1px red
+}
+section .left .left-content .con .add-form .add-form-left .form-group{
+    width: 85%;
+    float: left
+}
+section .left .left-content .con .add-form .add-form-left .form-group input{
+    text-align: right;
+    font-family: flatFont;
+    min-height: 8vh;
+    margin-top: 2vh
+}
+section .left .left-content .con .add-form .add-form-left .form-group textarea{
+    text-align: right;
+    font-family: flatFont;
+    margin-top: 2vh
+}
+section .left .left-content .con .add-form .add-form-left .form-group label{
+    color: #000;
+}
+section .left .left-content .con .add-form .add-form-left select {
+    font-family: flatFont
+}
+section .left .left-content .con .add-form .add-form-right{
+    width: 50%;
+    min-height: 5vh;
+    //float: right;
+    display: inline-block;
+    padding-top: 10vh;
+	padding-left:20vh;
+	
+  //  outline: solid 1px red
+}
+section .left .left-content .con .add-form .add-form-right .form-group{
+    width: 85%;
+	margin-left:50vh;
+   // float: right
+}
+section .left .left-content .con .add-form .add-form-right .form-group input{
+    text-align: right;
+    font-family: flatFont;
+    min-height: 8vh;
+    margin-top: 2vh
+}
+section .left .left-content .con .add-form-bottom{
+    width: 100%;
+    min-height: 15vh;
+    margin-top: 2vh;
+  //  outline: solid 1px red
+}
+section .left .left-content .con .add-form-bottom .add-form-bottom-left{
+    width: 50%;
+    min-height: 15vh;
+    display: inline-block;
+    float: left;
+  //  outline: solid 1px #000;
+}
+section .left .left-content .con .add-form-bottom .add-form-bottom-left a{
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-bottom: 2vh;
+    margin-left: 20%;
+    position: relative;
+    right: 4.1vw;
+}
+section .left .left-content .con .add-form-bottom .add-form-bottom-left button{
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-bottom: 2vh;
+    margin-left: 20%;
+}
+section .left .left-content .con .add-form-bottom .add-form-bottom-right{
+    width: 50%;
+    min-height: 15vh;
+    display: inline-block;
+    float: left;
+   // outline: solid 1px red;
+}
+section .left .left-content .con .add-form-bottom .add-form-bottom-right input{
+    width: 85%;
+    float: right;
+    display: inline-block;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    min-height: 7vh;
+}
+section .left .left-content .con .add-form-bottom .add-form-bottom-right button{
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-left: 33%;
+}
+section .left .left-content .con .add-form-bottom .add-form-bottom-left a{
+    display: inline-block;
+    width: 50%;
+    min-height: 7vh;
+    font-family: flatFont;
+    font-size: 1.5vw;
+    float: left;
+    margin-left: 33%;
+}
+section .left .left-content .con .add-form-bottom .add-form-bottom-right button[name=updateBlood]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .con .add-form-bottom .add-form-bottom-right button[name=updateCare]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .con .add-form-bottom .add-form-bottom-right button[name=updateIncub]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .con .add-form-bottom .add-form-bottom-right button[name=updateLabs]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .con .add-form-bottom .add-form-bottom-right button[name=updateCenter]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .con .add-form-bottom .add-form-bottom-right button[name=updateDoctor]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 1vh
+}
+section .left .left-content .con .add-form-bottom .add-form-bottom-right button[name=updatePharma]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .con .add-form-bottom .add-form-bottom-right button[name=updateHos]{
+    float: right;
+    display: inline-block;
+    width: 30%;
+    margin-top: 2vh
+}
+section .left .left-content .con .delete-form{
+    width: 50%;
+    min-height: 20vh;
+    margin: 0 auto;
+    position: relative;
+    top: 10vh;
+  //  outline: solid 1px red
+}
+section .left .left-content .con .delete-form .delete-form-left{
+    width: 30%;
+    min-height: 30vh;
+    display: inline-block;
+    float: left;
+    //outline: solid 1px red
+}
+section .left .left-content .con .delete-form .delete-form-left .form-group{
+    width: 100%;
+}
+section .left .left-content .con .delete-form .delete-form-left .form-group button{
+    width: 100%;
+    font-family: flatFont;
+    font-size: 1.3vw;
+    min-height: 7vh;
+    float: left;
+    margin-top: 4vh;
+    color: #000;
+}
+section .left .left-content .con .delete-form .delete-form-left .form-group button[type=button]{
+    color: #FFF
+}
+section .left .left-content .con .delete-form .delete-form-right{
+    width: 70%;
+    min-height: 20vh;
+    display: inline-block;
+    float: left;
+   // outline: solid 1px red
+}
+section .left .left-content .con .delete-form .delete-form-right input{
+    width: 90%;
+    min-height: 7vh;
+    float: right;
+    font-family: flatFont;
+    font-size: 1.3vw;
+    text-align: right;
+    margin-top: 4vh;
+}
+section .left .left-content .con .add-pharma,
+section .left .left-content .con .add-doctor,
+section .left .left-content .con .add-hospital{
+    width: 80%;
+    min-height: 115vh;
+    margin: 0 auto;
+    padding-top: 3vh;
+   // outline: solid 1px red
+}
+section .left .left-content .con .update-pharma{
+    width: 80%;
+    min-height: 90vh;
+    margin: 0 auto;
+    padding-top: 3vh
+}
+section .left .left-content .con .delete-pharma{
+    width: 80%;
+    min-height: 90vh;
+    margin: 0 auto;
+    padding-top: 3vh
+}
+section .left .left-content .con .add-pharma .add-right,
+section .left .left-content .con .update-pharma .add-right,
+section .left .left-content .con .add-doctor .add-right,
+section .left .left-content .con .update-doctor .add-right,
+section .left .left-content .con .add-hospital .add-right,
+section .left .left-content .con .update-hospital .add-right{
+    width: 49%;
+    min-height: 73vh;
+    border-left: solid 1px #bbb;
+    margin-left: 5px;
+    display: inline-block;
+   // outline: solid 1px red
+}
+section .left .left-content .con .add-doctor .add-right .form-group{
+    width: 100%;
+}
+section .left .left-content .con .add-doctor .add-right .form-group input{
+    width: 90%;
+    float: right;
+    min-height: 7vh;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    margin-bottom: 2vh;
+}
+section .left .left-content .con .add-doctor .add-left .form-group input{
+    width: 90%;
+    float: left;
+    min-height: 7vh;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    margin-bottom: 2vh;
+}
+section .left .left-content .con .add-doctor .add-left .form-group textarea{
+    width: 90%;
+    float: left;
+    text-align: right;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    margin-bottom: 2vh;
+}
+section .left .left-content .con .add-doctor .add-right .radio{
+    width: 100%;
+}
+section .left .left-content .con .add-doctor .add-right .radio label{
+    float: right;
+    font-family: flatFont;
+    margin-left: 1vw;
+    color: #000;
+    clear: right
+}
+section .left .left-content .con .checkbox{
+    width: 90%;
+    float: left;
+    font-family: flatFont;
+    font-size: 1.1vw;
+    text-align: right;
+    margin-bottom: 2vh;
+}
+section .left .left-content .con .checkbox label{
+    color: #000;
+}
+section .left .left-content .con .add-pharma .add-left,
+section .left .left-content .con .update-pharma .add-left,
+section .left .left-content .con .add-doctor .add-left,
+section .left .left-content .con .update-doctor .add-left,
+section .left .left-content .con .add-hospital .add-left,
+section .left .left-content .con .update-hospital .add-left{
+    width: 49%;
+    min-height: 75vh;
+    display: inline-block;
+    margin-left: 5px;
+    float: left;
+    //outline: solid 1px red
+}
+section .left .left-content .con .add-doctor-hos{
+    width: 85%;
+    margin: 0 auto;
+    min-height: 70vh;
+    //outline: solid 1px red;
+}
+section .left .left-content .con .add-doctor-hos .add-doctor-hos-top{
+    width: 100%;
+    min-height: 15vh;
+   // outline: solid 1px red;
+}
+section .left .left-content .con .add-doctor-hos .add-doctor-hos-center{
+    width: 100%;
+    min-height: 60vh;
+   // outline: solid 1px red;
+}
+section .left .left-content .con .add-doctor-hos .add-doctor-hos-bottom{
+    width: 100%;
+    min-height: 15vh;
+   // outline: solid 1px red;
+}
+/* bana outo complete*/
+
+
+#results {
+  display: none;
+    width: 204px;
+    display: absolute;
+    border: 1px solid #c0c0c0;
+     outline: solid 1px red;
+}
+
+#results .item {
+    padding: 3px;
+    font-family: Helvetica;
+    border-bottom: 1px solid #c0c0c0;
+}
+
+#results .item:last-child {
+    border-bottom: 0px;
+}
+
+#results .item:hover {
+    background-color: #f2f2f2;
+    cursor: pointer;
+}

@@ -1,0 +1,171 @@
+@font-face{
+    font-family: flat-font;
+    src: url(../fonts/JF-Flat-regular.ttf);
+}
+@font-face{
+    font-family: header-font;
+    src: url(../fonts/JF-Flat-regular.ttf);
+}
+.wrapper{
+    width: 100%;
+    overflow: hidden
+}
+.wrapper header{
+    width: 100%;
+    min-height: 12vh;
+    background-color: #3A3A3C;
+}
+.wrapper header .logo{
+    min-height: 12vh;
+    background-position: center;
+    background-repeat: no-repeat
+}
+.wrapper header .logo img{
+    height: 15vh
+}
+.wrapper header .note{
+    min-height: 12vh;
+    text-align: right;
+    padding-top: 6.5%
+}
+.wrapper header .note p{
+    color: #FFF;
+    font-family: header-font;
+    font-size: 1.5vw
+}
+.wrapper header .contact{
+    min-height: 12vh;
+    padding-top: 15%
+}
+.wrapper header .contact a:link , .wrapper header .contact a:visited{
+    color: #FFF;
+    font-family: flat-font;
+    font-size: 1.2vw;
+    margin-left: 1vw
+}
+.wrapper header .contact a:hover , .wrapper header .contact a:active{
+    color: #eec714;
+}
+.wrapper header .social{
+    min-height: 12vh;
+    padding-top: 10%
+}
+.wrapper header .social a:link , .wrapper header .social a:visited{
+    color: #FFF;
+    margin-right: 0.5vw;
+    float: right
+}
+.wrapper header .social a:hover , .wrapper header .social a:active{
+    color: #eec714;
+}
+.wrapper section .content{
+    min-height: 90vh;
+    margin-top: 3vh;
+   //outline: 1px solid black;
+}
+.wrapper section .content .first{
+    width: 100%;
+    min-height: 20vh;
+   // outline: 1px solid blue;
+}
+.wrapper section .content .first .right{
+    margin-left: 50vh;
+   width: 30%;
+   min-height: 20vh;
+   //outline: 1px solid red;
+   display: inline-block;
+   float: left;
+}
+.wrapper section .content .second{
+      width: 100%;
+    min-height: 60vh;
+    //outline: 1px solid blue;
+    margin-top: 2vh;
+    
+}
+.wrapper section .content .second .block{
+    width: 45%;
+    min-height: 3vh;
+    //outline: 1px solid gold;
+    margin-left: 50vh;
+}
+.wrapper section .content .second .block p{
+    text-align: right;
+   margin-top: 10px;
+    font-family: flat-font;
+    font-size: 1.2vw;
+}
+.wrapper section .content .second .block1,
+.wrapper section .content .second .block2,
+.wrapper section .content .second .block3,
+.wrapper section .content .second .block4{
+    width: 45%;
+    min-height: 10vh;
+  //  outline: 1px solid gold;
+    margin-left: 50vh;
+    padding: 7px;
+    margin-top: 5px;
+}
+.wrapper section .content .second .block1 p,
+.wrapper section .content .second .block2 p,
+.wrapper section .content .second .block3 p,
+.wrapper section .content .second .block4 p{
+    text-align: right;
+   margin-top: 10px;
+    font-family: flat-font;
+    font-size: 1.2vw;
+    color: white;
+}
+.wrapper section .content .second .block1{
+    border-top-left-radius: 3vh;
+    background-color: green;
+    opacity: 0.8;
+}
+.wrapper section .content .second .block2{
+    background-color: gold;
+    opacity: 0.8;
+}
+.wrapper section .content .second .block3{
+    background-color: red;
+    opacity: 0.8;
+}
+.wrapper section .content .second .block4{
+    border-bottom-right-radius: 3vh;
+    background-color: blue;
+    opacity: 0.8;
+}
+.wrapper section .content .third{
+      width: 100%;
+    min-height: 10vh;
+    //outline: 1px solid blue;
+}
+.wrapper section .content .third .social{
+    width: 20%;
+    min-height: 10vh;
+   // outline: 1px solid red;
+    margin-left: 80vh;   
+}
+.wrapper section .content .third .social img{
+    opacity: 0.8;
+}
+.wrapper section .content .third .social img:hover{
+    opacity: 1;
+}
+.wrapper footer {
+    width: 100%;
+    height: 10vh;
+    margin-top: 5vh;
+    padding-top: 2vh;
+    background-color: #3A3A3C;
+}
+.wrapper footer .footer-content {
+    width: 30%;
+    height: 7vh;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 1vh
+}
+.wrapper footer .footer-content p{
+    font-family: flat-font;
+    color: #FFF
+}

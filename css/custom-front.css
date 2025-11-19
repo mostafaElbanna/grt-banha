@@ -1,0 +1,323 @@
+@font-face {
+	font-family: 'regular';
+	font-style: normal;
+	font-weight: 400;
+	src: url(../../app/fonts/JF-Flat-regular.ttf);
+}
+
+@font-face {
+	font-family: 'bold';
+	font-style: normal;
+	font-weight: 700;
+	src: url(../../app/fonts/JF-Flat-regular.ttf);
+}
+html {
+    //background-color: black;	
+    background: url('../images/pattern-01.jpg');
+}
+body {
+	font-family: 'regular', "Helvetica Neue", Helvetica, "Noto Sans", sans-serif, Arial, sans-serif;
+	background: rgba(0,0,0,0);
+}
+*, p, a, section.blog .sidebar h3, section.blog .sidebar .sidebar-content .discussion-list li .details a,
+.footer-widgets p, .footer-widgets h5, h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6,
+section.breadcrumb h1, section.breadcrumb .breadcrumb li a,
+.portfolio-item .categories a, .gallery-item .categories a,
+.portfolio-item h4 a.name, .gallery-item h4 a.name,
+.portfolio-item .categories a:hover, .gallery-item .categories a:hover,
+.portfolio-item-details .item-description p,
+.portfolio-item-details .item-title .item-detail,
+.portfolio-item-details .item-title .item-detail span {
+	color: #FFFFFF;
+}
+.pagination > li > a, .pagination > li > span {
+	color: #000000;
+}
+.social-networks > li a i {
+	color: #CCCCCC;
+}
+.social-networks > li a:hover i {
+	color: #303641;
+}
+.footer-widgets, .site-footer {
+	background: rgba(0,0,0,0.5);
+	
+}
+.footer-widgets {
+	border-top: 1px solid #FFFFFF;
+}
+.breadcrumb {
+	background: rgba(0,0,0,0.5);
+	border-bottom: 1px solid #FFFFFF;
+}
+.portfolio-item-details {
+	background: none;
+}
+@media (min-width: 1200px) {
+	.container {
+		max-width: 970px;
+	}
+}
+.site-header-container {
+	/*background: #EAEAEA;*/
+	border-bottom: 1px solid #FFFFFF;
+}
+.slider-container {
+	background: rgba(0,0,0,0.5);
+	border-bottom: 1px solid #FFFFFF;
+}
+.site-header .site-logo a {
+	font-size: 20px;
+	font-family: 'bold', "Helvetica Neue", Helvetica, "Noto Sans", sans-serif, Arial, sans-serif;
+}
+a img {max-width: 100%;}
+.slider-container .slides .slide .slide-content h2 {
+	color: inherit;
+}
+.text-right {text-align: left;}
+.text-left {text-align: right;}
+.schools-slider.portfolio-item-details {
+	padding: 0;
+	overflow: hidden;
+}
+.slider-container .slides #slide .text-right{
+   // outline: 1px solid red;
+    //text-align: right;
+}
+.slider-container .slides #slide .text-right .text-right-content{
+   // outline: 1px solid yellow;
+    text-align: right;
+   // width: 300px;
+    padding-right: 120px;
+    //text-align: right;
+}
+.slider-container .slides .slide .slide-content{
+//outline:1px solid yellow;
+width:25%;
+}
+.slide .slide-image img{
+height:70%;
+}
+.schools-slider .slider-container {margin-bottom: 0;}
+.portfolio-item-details .item-images a {
+	//width: 100%;
+	max-height: 450px;
+}
+.portfolio-item-details .item-images .caption {
+	position: absolute;
+	bottom: 40px;
+	z-index: 2;
+	width: 100%;
+	padding: 15px;
+	font-size: 16px;
+	text-align: center;
+	color: #FFFFFF;
+	background: rgba(0,0,0,0.3);
+}
+.portfolio-item-details .item-images:hover .caption {background: rgba(0,0,0,0.6);}
+.schools-search {
+	padding: 20px 0;
+	border-bottom: 1px solid #EEEEEE;
+	font-size: 16px;
+}
+.portfolio-item{
+    padding: 1vh;
+}
+.portfolio-item:hover{
+   // border: 1px solid #cccccc;
+    box-shadow: 5px 5px 7px #303641;
+    transform: translateY(-10px);
+    transition: 0.5s;
+}
+.portfolio-item h4{
+    margin-right: 2vh;
+}
+.schools-search .search-form {
+	position: relative;
+}
+.schools-search input.form-control {
+	height: 40px;
+}
+.schools-search .btn {
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 1;
+	background: none;
+	height: 40px;
+	font-size: 16px;
+}
+.schools-search-list {
+	padding: 30px;
+	border-bottom: 1px solid #EEEEEE;
+}
+.col-sm-9 .breadcrumb.bc-3 {
+	float: right;
+}
+section.blog .sidebar {
+    outline: 1px solid red;
+	/*background: #EEEEEE;*/
+	padding: 10px 0;
+}
+a:hover {
+	color: #FF4E50;
+}
+.site-header-container{
+    //outline: 1px solid red;
+}
+.site-header .site-nav, .site-header .site-logo {
+    //outline: 1px solid red;
+	padding: 20px 0;
+}
+.site-header .site-nav ul li a span{
+    color: #CCCCCC;
+}
+.site-header .site-nav ul li a span:hover{
+    color: #fb6e6c;
+    transition: 0.3s;
+}
+.gallery-header {
+	margin: 0 0 20px;
+}
+section.blog .col-sm-12 > .blog-post-single:after,
+section.blog .col-sm-12 > .blog-posts:after {display: none;}
+.content-section .container{
+    padding-top: 10vh;
+    border-top: 1px solid white;
+}
+
+
+/*=============================================
+           about page
+==============================================*/
+.site-header-container-about{
+    background-image: url(../images/header.PNG);
+   border-bottom: 1px solid #fff;
+}
+#about .about-content-top{
+     //outline: 1px solid red;
+}
+#about .about-content-top img{
+     //outline: 1px solid red;
+     width: 50%;
+     min-height: 50%;
+     margin-right: 25%;
+}
+#about .about-content-down{
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+    //outline: 1px solid red;
+}
+#about .about-content-down hr{
+    width: 30%;
+}
+#about .about-content-down h3{
+     font-size: 1.8vw;
+}
+#about .about-content-down p{
+    margin-right: 7%;
+    font-size: 1vw;
+    color: #CCCCCC;
+}
+
+@media screen  and (max-width: 768px) {
+     #about .about-content-top img{
+     width: 70%;
+     min-height: 50%;
+     margin-right: 15%;
+}
+    #about .about-content-down h3 {
+		font-size: 5vw;
+	}
+        #about .about-content-down p{
+            font-size: 2.5vw;
+        }
+}
+
+/*=============================================
+           contact page
+==============================================*/
+.site-header-container-content{
+      background-image: url(../images/header.PNG);
+   border-bottom: 1px solid #fff;
+}
+#contact{
+    //outline: 1px solid red;
+    width: 90%;
+    margin-top: 5%;
+}
+#contact h2{
+    margin-right: 5%;
+    color: #CCCCCC;
+    text-shadow: 1px 1px 1px #fb6e6c;
+}
+#contact .contact-form{
+    border: 1px solid #303641;
+    box-shadow: 1px 1px 2px #CCCCCC;
+    width: 85%;
+    margin-right: -2vh;
+    padding: 3%;
+}
+#contact .contact-form input{
+    min-height: 5.8vh;
+}
+#contact .contact-form input,
+#contact .contact-form textarea{
+   //opacity: 0.5
+}
+#contact .contact-form button{
+    width: 100%;
+    min-height: 6vh;
+}
+#contact #map img{
+    width: 100%;
+    min-height: 30vh;
+}
+
+
+/*=============================================
+           activities page
+==============================================*/
+#portfolio-activities{
+    padding: 10vh;
+    //outline: 1px solid red;
+}
+
+/*=============================================
+           lastwork_details page
+==============================================*/
+.slider-container{
+   // outline: 1px solid red;
+}
+.slider-container .slide-image{
+  //  outline: 1px solid yellow;
+}
+.slider-container .slide-image img{
+    width: 70%;
+}
+#lastwork_details{
+   // outline: 1px solid red;
+}
+#lastwork_details h4{
+    margin-right: 30vh;
+}
+#lastwork_details h4.a{
+    margin-right: 20vh;
+}
+.border{
+	 border-radius: 20px;
+	 border: solid 1px #bbb;
+	margin-bottom:2vh;
+	padding-left:10px;
+	padding-right:20px;
+	//background-color:#d5d5d5;
+	 padding-top:20px;
+	 padding-bottom:20px;
+	}
+
+
+
+
+
+
+

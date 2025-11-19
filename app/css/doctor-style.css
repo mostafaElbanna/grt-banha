@@ -1,0 +1,53 @@
+section{
+    min-height: 78vh;
+    background-image: url(../images/EgyptianDrs.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 98%;
+    padding-top: 13vh;
+}
+section .search{
+    width: 28%;
+    min-height: 40vh;
+    -moz-border-radius: 10px;
+    -webkit-border-radius: 10px;
+    border-radius: 10px;
+    float: left;
+    margin-left: 35%
+}
+section .search .search-content{
+    width: 90%;
+    min-height: 40vh;
+    margin: 0 auto;
+    font-family: flat-font
+}
+section .search .search-content select{
+    cursor: pointer;
+    height: 50px;
+    font-size: 1.3vw;
+}
+section .search .search-content select option{
+    text-align: right;
+    cursor: pointer;
+}
+section .search .search-content input{
+    height: 50px;
+    width: 100%;
+    text-align: right;
+    font-size: 1.3vw;
+}
+section .search .search-content button{
+    text-align: center;
+    font-size: 1.5vw;
+    width: 100%;
+    height: 50px;
+}
+section .search .search-content a{
+    display: block;
+    text-align: center;
+    font-size: 1.5vw;
+    width: 100%;
+    margin-top: 2.5vh;
+    height: 50px;
+    padding-top: 1.5vh;
+}
